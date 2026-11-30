@@ -1,0 +1,39 @@
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Local Python and Jupyter files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated results, datasets and weights
+data/
+datasets/
+photos/
+runs/
+checkpoints/
+answers_*.jsonl
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.zip
+!/homeworks/HW1/calibration.zip
+
+# Instructor materials and old versions
+instructor/
+_old/
