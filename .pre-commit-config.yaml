@@ -18,3 +18,4 @@ repos:
         exclude: '\.ipynb$'
       - id: check-added-large-files
         args: [--maxkb=10240, --enforce-all]
+        exclude: '^lectures/gifs/06_SSL_без_негативов_слайд_35\.gif$'
