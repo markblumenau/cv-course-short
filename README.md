@@ -4,12 +4,14 @@
 
 ## Лекции и семинары
 
-| Тема | Лекция | Семинар |
-| --- | --- | --- |
-| Камера и изображение | [PDF](lectures/01_Камера_и_изображение.pdf) | [Калибровка камеры и PSF](seminars/01_Камера_калибровка_PSF.ipynb) |
-| Классическое компьютерное зрение | [PDF](lectures/02_Классическое_CV.pdf) | [Фильтры, границы, морфология](seminars/02_Фильтры_границы_морфология.ipynb) |
-| Vision Transformer | [PDF](lectures/03_ViT.pdf) | |
-| DETR | [PDF](lectures/04_DETR.pdf) | [DETR с нуля](seminars/04_DETR_с_нуля.ipynb) |
+| Тема | Лекция | Семинары | Анимации |
+| --- | --- | --- | --- |
+| Камера и изображение | [PDF](lectures/01_Камера_и_изображение.pdf) | [Калибровка камеры и PSF](seminars/01_Камера_калибровка_PSF.ipynb) | [Rolling shutter](lectures/gifs/01_Камера_и_изображение_слайд_24_1.gif) |
+| Классическое компьютерное зрение | [PDF](lectures/02_Классическое_CV.pdf) | [Фильтры, границы, морфология](seminars/02_Фильтры_границы_морфология.ipynb) | [Свёртка](lectures/gifs/no_padding_no_strides.gif), [Преобразование Хафа](lectures/gifs/hough_transform.gif), [Голосование Хафа](lectures/gifs/02_Классическое_CV_image42.gif) |
+| Vision Transformer | [PDF](lectures/03_ViT.pdf) | | |
+| DETR | [PDF](lectures/04_DETR.pdf) | [DETR с нуля](seminars/04_DETR_с_нуля.ipynb) | |
+| SSL. Контрастивные методы | [PDF](lectures/05_SSL_контрастивные_методы.pdf) | | [SimCLR](lectures/gifs/05_SSL_контрастивные_методы_слайд_15.gif) |
+| SSL без негативов | [PDF](lectures/06_SSL_без_негативов.pdf) | | [DINOv2 на видео](lectures/gifs/06_SSL_без_негативов_слайд_35.gif) (28 МБ) |
 
 Анимации к лекциям лежат в [lectures/gifs](lectures/gifs/).
 
