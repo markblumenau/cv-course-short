@@ -12,6 +12,7 @@
 | DETR | [PDF](lectures/04_DETR.pdf) | [DETR с нуля](seminars/04_DETR_с_нуля.ipynb) | |
 | SSL. Контрастивные методы | [PDF](lectures/05_SSL_контрастивные_методы.pdf) | | [SimCLR](lectures/gifs/05_SSL_контрастивные_методы_слайд_15.gif) |
 | SSL без негативов | [PDF](lectures/06_SSL_без_негативов.pdf) | | [DINOv2 на видео](lectures/gifs/06_SSL_без_негативов_слайд_35.gif) (28 МБ) |
+| Оценка позы человека | [PDF](lectures/07_Оценка_позы.pdf) | | [Поза на видео](lectures/gifs/07_Оценка_позы_слайд_28.gif) (8 МБ) |
 
 Анимации к лекциям лежат в [lectures/gifs](lectures/gifs/).
 
